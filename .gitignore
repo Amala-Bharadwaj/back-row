@@ -1,0 +1,6 @@
+node_modules/
+dist/
+EXPLAIN.tmp.md
+QUESTIONS.md
+video/*.mp4
+video/VIDEO_SCRIPT.md
