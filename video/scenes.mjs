@@ -24,7 +24,7 @@ export default {
     },
     {
       seconds: 13,
-      say: "Back Row is for students giving talks, and for the TAs who sit at the back. Here's a sample lecture in a 200-seat hall. Each bar is one row of seats.",
+      say: "Back Row is for students giving talks, and for the TAs who sit at the back. Here's a sample lecture in a 200 seat hall. Each bar is one row of seats.",
       action: async page => {
         await page.locator(".rows").hover();
       },
@@ -49,7 +49,7 @@ export default {
     },
     {
       seconds: 18,
-      say: "The fix list says what to change. In this hall, text needs at least twenty-three point, and this chart has twenty-six pieces of text under that. The light grey takeaways drop to 1.8 to 1 contrast. The usual minimum is 4.5 to 1.",
+      say: "The fix list says what to change. In this hall, text needs at least twenty three point, and this chart has twenty six pieces of text under that. The light grey takeaways drop to 1.8 to 1 contrast. The usual minimum is 4.5 to 1.",
       action: async page => {
         await page.keyboard.press("Escape");
         await scrollTo(page, ".fixes");
@@ -73,7 +73,7 @@ export default {
     },
     {
       seconds: 14,
-      say: "I can also type in my own room. With twenty-four rows, the back row is twenty-six and a half metres away, and the back rows turn amber again.",
+      say: "I can also type in my own room. With twenty four rows, the back row is twenty six and a half metres away, and the back rows turn amber again.",
       action: async page => {
         await scrollTop(page);
         await page.waitForTimeout(700);
@@ -86,7 +86,7 @@ export default {
     },
     {
       seconds: 12,
-      say: "Room light matters too. At twenty-five percent, even near-black text on white falls under 4.5 to 1.",
+      say: "Room light matters too. At twenty five percent, even near black text on white falls under 4.5 to 1.",
       action: async page => {
         await page.selectOption("#room", "hall");
         await scrollTop(page);
@@ -105,10 +105,6 @@ export default {
         await page.waitForTimeout(300);
         await page.evaluate(() => window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" }));
       },
-    },
-    {
-      seconds: 12,
-      say: "The limits: font size stands in for letter height, real rooms have side seats and slopes, and the blur is an illustration, not a model of anyone's eyes.",
     },
     {
       seconds: 9,
